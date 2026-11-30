@@ -3,12 +3,25 @@
 | 主播 | Mr.Quin |
 | -------------------- | ------------------------------------------------------------ |
 | **上传者** | **胧黑** |
-| **数据更新时间** | **2026-11-29** |
-| **累积计入视频数量** | **1061** |
+| **数据更新时间** | **2026-11-30** |
+| **累积计入视频数量** | **1062** |
 | **最旧视频** | [【Mr.Quin】2022年8月17日《异度之刃3》弹幕录像](https://www.bilibili.com/video/av644671524/) |
-| **最新视频** | [【Mr.Quin】2026年11月28日《明日方舟：终末地》弹幕录像](https://www.bilibili.com/video/av117696549095112/) |
+| **最新视频** | [【Mr.Quin】2026年11月29日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117703612304156/) |
 
 ---
+
+## Grand Theft Auto VI
+
+| 游戏名称 | 直播日期 | 时长 | 集数   | 标题 | aid |
+| -------- | :------ | :---: | :---: | --- | :-: |
+| Grand Theft Auto VI | 2026-11-18 | 19:22:24 | Part 1 | [【Mr.Quin】2026年11月18日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117649187015478/) | 117649187015478 |
+| Grand Theft Auto VI | 2026-11-19 | 15:39:00 | Part 2 | [【Mr.Quin】2026年11月19日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117653800748333/) | 117653800748333 |
+| Grand Theft Auto VI | 2026-11-20 | 12:32:53 | Part 3 | [【Mr.Quin】2026年11月20日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117658766870731/) | 117658766870731 |
+| Grand Theft Auto VI | 2026-11-21 | 10:39:43 | Part 4 | [【Mr.Quin】2026年11月21日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117664571721939/) | 117664571721939 |
+| Grand Theft Auto VI | 2026-11-22 | 11:25:10 | Part 5 | [【Mr.Quin】2026年11月22日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117671098123551/) | 117671098123551 |
+| Grand Theft Auto VI | 2026-11-23 | 07:30:43 | Part 6 | [【Mr.Quin】2026年11月23日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117676466768658/) | 117676466768658 |
+| Grand Theft Auto VI | 2026-11-25 | 05:23:29 | Part 7 | [【Mr.Quin】2026年11月25日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117680728178952/) | 117680728178952 |
+| Grand Theft Auto VI | 2026-11-29 | 06:30:21 | Part 8 | [【Mr.Quin】2026年11月29日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117703612304156/) | 117703612304156 |
 
 ## 明日方舟：终末地
 
@@ -54,18 +67,6 @@
 | 游戏名称 | 直播日期 | 时长 | 集数   | 标题 | aid |
 | -------- | :------ | :---: | :---: | --- | :-: |
 | 联通の制裁 | 2026-11-26 | 00:05:02 | Part 1 | [【Mr.Quin】2026年11月26日《联通の制裁》弹幕录像](https://www.bilibili.com/video/av117683362203105/) | 117683362203105 |
-
-## Grand Theft Auto VI
-
-| 游戏名称 | 直播日期 | 时长 | 集数   | 标题 | aid |
-| -------- | :------ | :---: | :---: | --- | :-: |
-| Grand Theft Auto VI | 2026-11-18 | 19:22:24 | Part 1 | [【Mr.Quin】2026年11月18日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117649187015478/) | 117649187015478 |
-| Grand Theft Auto VI | 2026-11-19 | 15:39:00 | Part 2 | [【Mr.Quin】2026年11月19日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117653800748333/) | 117653800748333 |
-| Grand Theft Auto VI | 2026-11-20 | 12:32:53 | Part 3 | [【Mr.Quin】2026年11月20日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117658766870731/) | 117658766870731 |
-| Grand Theft Auto VI | 2026-11-21 | 10:39:43 | Part 4 | [【Mr.Quin】2026年11月21日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117664571721939/) | 117664571721939 |
-| Grand Theft Auto VI | 2026-11-22 | 11:25:10 | Part 5 | [【Mr.Quin】2026年11月22日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117671098123551/) | 117671098123551 |
-| Grand Theft Auto VI | 2026-11-23 | 07:30:43 | Part 6 | [【Mr.Quin】2026年11月23日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117676466768658/) | 117676466768658 |
-| Grand Theft Auto VI | 2026-11-25 | 05:23:29 | Part 7 | [【Mr.Quin】2026年11月25日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117680728178952/) | 117680728178952 |
 
 ## 荒野大镖客：救赎2
 
