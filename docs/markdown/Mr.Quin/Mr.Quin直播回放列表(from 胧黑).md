@@ -3,10 +3,10 @@
 | 主播 | Mr.Quin |
 | -------------------- | ------------------------------------------------------------ |
 | **上传者** | **胧黑** |
-| **数据更新时间** | **2026-12-08** |
-| **累积计入视频数量** | **1067** |
+| **数据更新时间** | **2026-12-10** |
+| **累积计入视频数量** | **1068** |
 | **最旧视频** | [【Mr.Quin】2022年8月17日《异度之刃3》弹幕录像](https://www.bilibili.com/video/av644671524/) |
-| **最新视频** | [【Mr.Quin】2026年12月7日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117748222986612/) |
+| **最新视频** | [【Mr.Quin】2026年12月8日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117754296272578/) |
 
 ---
 
@@ -27,6 +27,7 @@
 | Grand Theft Auto VI | 2026-12-03 | 07:04:00 | Part 11 | [【Mr.Quin】2026年12月3日《Grand Theft Auto VI》+《漫威钢铁侠》预告片品鉴 弹幕录像](https://www.bilibili.com/video/av117726026662155/) | 117726026662155 |
 | Grand Theft Auto VI | 2026-12-04 | 06:58:43 | Part 12 | [【Mr.Quin】2026年12月4日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117732116793702/) | 117732116793702 |
 | Grand Theft Auto VI | 2026-12-07 | 06:32:31 | Part 13 | [【Mr.Quin】2026年12月7日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117748222986612/) | 117748222986612 |
+| Grand Theft Auto VI | 2026-12-08 | 06:09:55 | Part 14 | [【Mr.Quin】2026年12月8日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117754296272578/) | 117754296272578 |
 
 ## 漫威钢铁侠
 
