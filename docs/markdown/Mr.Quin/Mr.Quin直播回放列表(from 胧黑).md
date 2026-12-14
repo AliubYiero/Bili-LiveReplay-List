@@ -3,12 +3,33 @@
 | 主播 | Mr.Quin |
 | -------------------- | ------------------------------------------------------------ |
 | **上传者** | **胧黑** |
-| **数据更新时间** | **2026-12-14** |
-| **累积计入视频数量** | **1070** |
+| **数据更新时间** | **2026-12-15** |
+| **累积计入视频数量** | **1074** |
 | **最旧视频** | [【Mr.Quin】2022年8月17日《异度之刃3》弹幕录像](https://www.bilibili.com/video/av644671524/) |
-| **最新视频** | [【Mr.Quin】2026年12月11日《TGA2026颁奖典礼》弹幕录像](https://www.bilibili.com/video/av117766325534988/) |
+| **最新视频** | [【Mr.Quin】2026年12月13日《芙娅之魂》+《？？？？？？》弹幕录像](https://www.bilibili.com/video/av117782918202320/) |
 
 ---
+
+## 芙娅之魂
+
+| 游戏名称 | 直播日期 | 时长 | 集数   | 标题 | aid |
+| -------- | :------ | :---: | :---: | --- | :-: |
+| 芙娅之魂 | 2026-12-13 | 08:04:01 | Part 1 | [【Mr.Quin】2026年12月13日《芙娅之魂》+《？？？？？？》弹幕录像](https://www.bilibili.com/video/av117782918202320/) | 117782918202320 |
+
+## ？？？？？？
+
+| 游戏名称 | 直播日期 | 时长 | 集数   | 标题 | aid |
+| -------- | :------ | :---: | :---: | --- | :-: |
+| ？？？？？？ | 2026-11-29 | 06:30:21 | Part 1 | [【Mr.Quin】2026年11月29日《？？？？？？》弹幕录像](https://www.bilibili.com/video/av117703612304156/) | 117703612304156 |
+| ？？？？？？ | 2026-11-29 | 06:30:21 | Part 2 | [【Mr.Quin】2026年11月29日《？？？？？？》弹幕录像](https://www.bilibili.com/video/av117703612304156/) | 117703612304156 |
+| ？？？？？？ | 2026-11-30 | 06:48:31 | Part 3 | [【Mr.Quin】2026年11月30日《？？？？？？》弹幕录像](https://www.bilibili.com/video/av117708393809054/) | 117708393809054 |
+| ？？？？？？ | 2026-11-30 | 06:48:31 | Part 4 | [【Mr.Quin】2026年11月30日《？？？？？？》弹幕录像](https://www.bilibili.com/video/av117708393809054/) | 117708393809054 |
+| ？？？？？？ | 2026-12-02 | 08:40:53 | Part 5 | [【Mr.Quin】2026年12月2日《？？？？？？》弹幕录像](https://www.bilibili.com/video/av117720372741115/) | 117720372741115 |
+| ？？？？？？ | 2026-12-02 | 08:40:53 | Part 6 | [【Mr.Quin】2026年12月2日《？？？？？？》弹幕录像](https://www.bilibili.com/video/av117720372741115/) | 117720372741115 |
+| ？？？？？？ | 2026-12-03 | 07:04:00 | Part 7 | [【Mr.Quin】2026年12月3日《？？？？？？》+《漫威钢铁侠》预告片品鉴 弹幕录像](https://www.bilibili.com/video/av117726026662155/) | 117726026662155 |
+| ？？？？？？ | 2026-12-03 | 07:04:00 | Part 8 | [【Mr.Quin】2026年12月3日《？？？？？？》+《漫威钢铁侠》预告片品鉴 弹幕录像](https://www.bilibili.com/video/av117726026662155/) | 117726026662155 |
+| ？？？？？？ | 2026-12-12 | 07:39:58 | Part 9 | [【Mr.Quin】2026年12月12日《？？？？？？》弹幕录像](https://www.bilibili.com/video/av117778707120633/) | 117778707120633 |
+| ？？？？？？ | 2026-12-13 | 08:04:01 | Part 10 | [【Mr.Quin】2026年12月13日《芙娅之魂》+《？？？？？？》弹幕录像](https://www.bilibili.com/video/av117782918202320/) | 117782918202320 |
 
 ## TGA2026颁奖典礼
 
@@ -27,20 +48,17 @@
 | Grand Theft Auto VI | 2026-11-22 | 11:25:10 | Part 5 | [【Mr.Quin】2026年11月22日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117671098123551/) | 117671098123551 |
 | Grand Theft Auto VI | 2026-11-23 | 07:30:43 | Part 6 | [【Mr.Quin】2026年11月23日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117676466768658/) | 117676466768658 |
 | Grand Theft Auto VI | 2026-11-25 | 05:23:29 | Part 7 | [【Mr.Quin】2026年11月25日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117680728178952/) | 117680728178952 |
-| Grand Theft Auto VI | 2026-11-29 | 06:30:21 | Part 8 | [【Mr.Quin】2026年11月29日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117703612304156/) | 117703612304156 |
-| Grand Theft Auto VI | 2026-11-30 | 06:48:31 | Part 9 | [【Mr.Quin】2026年11月30日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117708393809054/) | 117708393809054 |
-| Grand Theft Auto VI | 2026-12-02 | 08:40:53 | Part 10 | [【Mr.Quin】2026年12月2日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117720372741115/) | 117720372741115 |
-| Grand Theft Auto VI | 2026-12-03 | 07:04:00 | Part 11 | [【Mr.Quin】2026年12月3日《Grand Theft Auto VI》+《漫威钢铁侠》预告片品鉴 弹幕录像](https://www.bilibili.com/video/av117726026662155/) | 117726026662155 |
-| Grand Theft Auto VI | 2026-12-04 | 06:58:43 | Part 12 | [【Mr.Quin】2026年12月4日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117732116793702/) | 117732116793702 |
-| Grand Theft Auto VI | 2026-12-07 | 06:32:31 | Part 13 | [【Mr.Quin】2026年12月7日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117748222986612/) | 117748222986612 |
-| Grand Theft Auto VI | 2026-12-08 | 06:09:55 | Part 14 | [【Mr.Quin】2026年12月8日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117754296272578/) | 117754296272578 |
-| Grand Theft Auto VI | 2026-12-09 | 06:15:16 | Part 15 | [【Mr.Quin】2026年12月9日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117759111333003/) | 117759111333003 |
+| Grand Theft Auto VI | 2026-12-04 | 06:58:43 | Part 8 | [【Mr.Quin】2026年12月4日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117732116793702/) | 117732116793702 |
+| Grand Theft Auto VI | 2026-12-07 | 06:32:31 | Part 9 | [【Mr.Quin】2026年12月7日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117748222986612/) | 117748222986612 |
+| Grand Theft Auto VI | 2026-12-08 | 06:09:55 | Part 10 | [【Mr.Quin】2026年12月8日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117754296272578/) | 117754296272578 |
+| Grand Theft Auto VI | 2026-12-09 | 06:15:16 | Part 11 | [【Mr.Quin】2026年12月9日《Grand Theft Auto VI》弹幕录像](https://www.bilibili.com/video/av117759111333003/) | 117759111333003 |
 
 ## 漫威钢铁侠
 
 | 游戏名称 | 直播日期 | 时长 | 集数   | 标题 | aid |
 | -------- | :------ | :---: | :---: | --- | :-: |
-| 漫威钢铁侠 | 2026-12-03 | 07:04:00 | Part 1 | [【Mr.Quin】2026年12月3日《Grand Theft Auto VI》+《漫威钢铁侠》预告片品鉴 弹幕录像](https://www.bilibili.com/video/av117726026662155/) | 117726026662155 |
+| 漫威钢铁侠 | 2026-12-03 | 07:04:00 | Part 1 | [【Mr.Quin】2026年12月3日《？？？？？？》+《漫威钢铁侠》预告片品鉴 弹幕录像](https://www.bilibili.com/video/av117726026662155/) | 117726026662155 |
+| 漫威钢铁侠 | 2026-12-03 | 07:04:00 | Part 2 | [【Mr.Quin】2026年12月3日《？？？？？？》+《漫威钢铁侠》预告片品鉴 弹幕录像](https://www.bilibili.com/video/av117726026662155/) | 117726026662155 |
 
 ## 明日方舟：终末地
 
@@ -851,14 +869,12 @@
 | 游戏名称 | 直播日期 | 时长 | 集数   | 标题 | aid |
 | -------- | :------ | :---: | :---: | --- | :-: |
 | GONE Fishing / 去钓鱼喽 | 2026-05-09 | 04:01:06 | Part 1 | [【Mr.Quin】2026年5月9日《GONE Fishing / 去钓鱼喽》弹幕录像（不全，缺最后一小时 NBA 2K26 部分）](https://www.bilibili.com/video/av116547041364666/) | 116547041364666 |
-| GONE Fishing / 去钓鱼喽 | 2026-05-09 | 04:01:06 | Part 2 | [【Mr.Quin】2026年5月9日《GONE Fishing / 去钓鱼喽》弹幕录像（不全，缺最后一小时 NBA 2K26 部分）](https://www.bilibili.com/video/av116547041364666/) | 116547041364666 |
 
 ## Mixtape / 混音青春
 
 | 游戏名称 | 直播日期 | 时长 | 集数   | 标题 | aid |
 | -------- | :------ | :---: | :---: | --- | :-: |
 | Mixtape / 混音青春 | 2026-05-08 | 03:44:20 | Part 1 | [【Mr.Quin】2026年5月8日《Mixtape / 混音青春》弹幕录像](https://www.bilibili.com/video/av116541085451476/) | 116541085451476 |
-| Mixtape / 混音青春 | 2026-05-08 | 03:44:20 | Part 2 | [【Mr.Quin】2026年5月8日《Mixtape / 混音青春》弹幕录像](https://www.bilibili.com/video/av116541085451476/) | 116541085451476 |
 
 ## Gamble With Your Friends
 
