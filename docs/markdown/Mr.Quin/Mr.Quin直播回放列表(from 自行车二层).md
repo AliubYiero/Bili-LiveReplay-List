@@ -3,24 +3,32 @@
 | 主播 | Mr.Quin |
 | -------------------- | ------------------------------------------------------------ |
 | **上传者** | **自行车二层** |
-| **数据更新时间** | **2026-12-27** |
-| **累积计入视频数量** | **1061** |
+| **数据更新时间** | **2026-12-28** |
+| **累积计入视频数量** | **1062** |
 | **最旧视频** | [【quin录播】22-12-28 消防员模拟器](https://www.bilibili.com/video/av861948885/) |
-| **最新视频** | [【quin录播】 2026-12-26 B SONIC PICO PARK + quin遥控gpt——地狱厨房](https://www.bilibili.com/video/av117852879257853/) |
+| **最新视频** | [【quin录播】 2026-12-27 B quin遥控gpt——龙背上的狗骑士](https://www.bilibili.com/video/av117858717669225/) |
 
 ---
+
+## B quin遥控gpt——龙背上的狗骑士
+
+| 游戏名称 | 直播日期 | 时长 | 集数   | 标题 | aid |
+| -------- | :------ | :---: | :---: | --- | :-: |
+| B quin遥控gpt——龙背上的狗骑士 | 2026-12-27 | 04:57:46 | Part 1 | [【quin录播】 2026-12-27 B quin遥控gpt——龙背上的狗骑士](https://www.bilibili.com/video/av117858717669225/) | 117858717669225 |
 
 ## B SONIC PICO PARK
 
 | 游戏名称 | 直播日期 | 时长 | 集数   | 标题 | aid |
 | -------- | :------ | :---: | :---: | --- | :-: |
-| B SONIC PICO PARK | 2026-12-26 | 07:47:49 | Part 1 | [【quin录播】 2026-12-26 B SONIC PICO PARK + quin遥控gpt——地狱厨房](https://www.bilibili.com/video/av117852879257853/) | 117852879257853 |
+| B SONIC PICO PARK | 2026-12-26 | 07:47:49 | Part 1 | [【quin录播】 2026-12-26 B SONIC PICO PARK + quin遥控gpt——韦厨私房菜](https://www.bilibili.com/video/av117852879257853/) | 117852879257853 |
+| B SONIC PICO PARK | 2026-12-26 | 07:47:49 | Part 2 | [【quin录播】 2026-12-26 B SONIC PICO PARK + quin遥控gpt——韦厨私房菜](https://www.bilibili.com/video/av117852879257853/) | 117852879257853 |
 
-## quin遥控gpt——地狱厨房
+## quin遥控gpt——韦厨私房菜
 
 | 游戏名称 | 直播日期 | 时长 | 集数   | 标题 | aid |
 | -------- | :------ | :---: | :---: | --- | :-: |
-| quin遥控gpt——地狱厨房 | 2026-12-26 | 07:47:49 | Part 1 | [【quin录播】 2026-12-26 B SONIC PICO PARK + quin遥控gpt——地狱厨房](https://www.bilibili.com/video/av117852879257853/) | 117852879257853 |
+| quin遥控gpt——韦厨私房菜 | 2026-12-26 | 07:47:49 | Part 1 | [【quin录播】 2026-12-26 B SONIC PICO PARK + quin遥控gpt——韦厨私房菜](https://www.bilibili.com/video/av117852879257853/) | 117852879257853 |
+| quin遥控gpt——韦厨私房菜 | 2026-12-26 | 07:47:49 | Part 2 | [【quin录播】 2026-12-26 B SONIC PICO PARK + quin遥控gpt——韦厨私房菜](https://www.bilibili.com/video/av117852879257853/) | 117852879257853 |
 
 ## B quin遥控gpt——天道奥加
 
@@ -40,7 +48,6 @@
 | 游戏名称 | 直播日期 | 时长 | 集数   | 标题 | aid |
 | -------- | :------ | :---: | :---: | --- | :-: |
 | B quin遥控gpt——史道难 | 2026-12-21 | 05:53:46 | Part 1 | [【quin录播】 2026-12-21 B quin遥控gpt——史道难](https://www.bilibili.com/video/av117824760649883/) | 117824760649883 |
-| B quin遥控gpt——史道难 | 2026-12-21 | 05:53:46 | Part 2 | [【quin录播】 2026-12-21 B quin遥控gpt——史道难](https://www.bilibili.com/video/av117824760649883/) | 117824760649883 |
 
 ## B 异于天堂
 
