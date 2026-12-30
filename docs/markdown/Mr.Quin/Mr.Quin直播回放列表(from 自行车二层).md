@@ -3,18 +3,39 @@
 | 主播 | Mr.Quin |
 | -------------------- | ------------------------------------------------------------ |
 | **上传者** | **自行车二层** |
-| **数据更新时间** | **2026-12-29** |
-| **累积计入视频数量** | **1063** |
+| **数据更新时间** | **2026-12-30** |
+| **累积计入视频数量** | **1064** |
 | **最旧视频** | [【quin录播】22-12-28 消防员模拟器](https://www.bilibili.com/video/av861948885/) |
-| **最新视频** | [【quin录播】 2026-12-28 B 疯狂星期一](https://www.bilibili.com/video/av117864304478314/) |
+| **最新视频** | [【quin录播】 2026-12-29 B 明日方舟：终末地直播 + quin遥控gpt——龙背上的狗骑士](https://www.bilibili.com/video/av117869740367564/) |
 
 ---
 
-## B 疯狂星期一
+## B 明日方舟：终末地直播
 
 | 游戏名称 | 直播日期 | 时长 | 集数   | 标题 | aid |
 | -------- | :------ | :---: | :---: | --- | :-: |
-| B 疯狂星期一 | 2026-12-28 | 05:23:46 | Part 1 | [【quin录播】 2026-12-28 B 疯狂星期一](https://www.bilibili.com/video/av117864304478314/) | 117864304478314 |
+| B 明日方舟：终末地直播 | 2026-12-29 | 03:40:28 | Part 1 | [【quin录播】 2026-12-29 B 明日方舟：终末地直播 + quin遥控gpt——龙背上的狗骑士](https://www.bilibili.com/video/av117869740367564/) | 117869740367564 |
+
+## quin遥控gpt——龙背上的狗骑士
+
+| 游戏名称 | 直播日期 | 时长 | 集数   | 标题 | aid |
+| -------- | :------ | :---: | :---: | --- | :-: |
+| quin遥控gpt——龙背上的狗骑士 | 2026-12-29 | 03:40:28 | Part 1 | [【quin录播】 2026-12-29 B 明日方舟：终末地直播 + quin遥控gpt——龙背上的狗骑士](https://www.bilibili.com/video/av117869740367564/) | 117869740367564 |
+
+## B SONIC PICO PARK
+
+| 游戏名称 | 直播日期 | 时长 | 集数   | 标题 | aid |
+| -------- | :------ | :---: | :---: | --- | :-: |
+| B SONIC PICO PARK | 2026-12-26 | 07:47:49 | Part 1 | [【quin录播】 2026-12-26 B SONIC PICO PARK + quin遥控gpt——韦厨私房菜](https://www.bilibili.com/video/av117852879257853/) | 117852879257853 |
+| B SONIC PICO PARK | 2026-12-28 | 05:23:46 | Part 2 | [【quin录播】 2026-12-28 B SONIC PICO PARK + quin遥控gpt——付费哈气](https://www.bilibili.com/video/av117864304478314/) | 117864304478314 |
+| B SONIC PICO PARK | 2026-12-28 | 05:23:46 | Part 3 | [【quin录播】 2026-12-28 B SONIC PICO PARK + quin遥控gpt——付费哈气](https://www.bilibili.com/video/av117864304478314/) | 117864304478314 |
+
+## quin遥控gpt——付费哈气
+
+| 游戏名称 | 直播日期 | 时长 | 集数   | 标题 | aid |
+| -------- | :------ | :---: | :---: | --- | :-: |
+| quin遥控gpt——付费哈气 | 2026-12-28 | 05:23:46 | Part 1 | [【quin录播】 2026-12-28 B SONIC PICO PARK + quin遥控gpt——付费哈气](https://www.bilibili.com/video/av117864304478314/) | 117864304478314 |
+| quin遥控gpt——付费哈气 | 2026-12-28 | 05:23:46 | Part 2 | [【quin录播】 2026-12-28 B SONIC PICO PARK + quin遥控gpt——付费哈气](https://www.bilibili.com/video/av117864304478314/) | 117864304478314 |
 
 ## B quin遥控gpt——龙背上的狗骑士
 
@@ -22,19 +43,11 @@
 | -------- | :------ | :---: | :---: | --- | :-: |
 | B quin遥控gpt——龙背上的狗骑士 | 2026-12-27 | 04:57:46 | Part 1 | [【quin录播】 2026-12-27 B quin遥控gpt——龙背上的狗骑士](https://www.bilibili.com/video/av117858717669225/) | 117858717669225 |
 
-## B SONIC PICO PARK
-
-| 游戏名称 | 直播日期 | 时长 | 集数   | 标题 | aid |
-| -------- | :------ | :---: | :---: | --- | :-: |
-| B SONIC PICO PARK | 2026-12-26 | 07:47:49 | Part 1 | [【quin录播】 2026-12-26 B SONIC PICO PARK + quin遥控gpt——韦厨私房菜](https://www.bilibili.com/video/av117852879257853/) | 117852879257853 |
-| B SONIC PICO PARK | 2026-12-26 | 07:47:49 | Part 2 | [【quin录播】 2026-12-26 B SONIC PICO PARK + quin遥控gpt——韦厨私房菜](https://www.bilibili.com/video/av117852879257853/) | 117852879257853 |
-
 ## quin遥控gpt——韦厨私房菜
 
 | 游戏名称 | 直播日期 | 时长 | 集数   | 标题 | aid |
 | -------- | :------ | :---: | :---: | --- | :-: |
 | quin遥控gpt——韦厨私房菜 | 2026-12-26 | 07:47:49 | Part 1 | [【quin录播】 2026-12-26 B SONIC PICO PARK + quin遥控gpt——韦厨私房菜](https://www.bilibili.com/video/av117852879257853/) | 117852879257853 |
-| quin遥控gpt——韦厨私房菜 | 2026-12-26 | 07:47:49 | Part 2 | [【quin录播】 2026-12-26 B SONIC PICO PARK + quin遥控gpt——韦厨私房菜](https://www.bilibili.com/video/av117852879257853/) | 117852879257853 |
 
 ## B quin遥控gpt——天道奥加
 
