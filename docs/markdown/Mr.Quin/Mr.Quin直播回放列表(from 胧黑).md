@@ -3,12 +3,25 @@
 | 主播 | Mr.Quin |
 | -------------------- | ------------------------------------------------------------ |
 | **上传者** | **胧黑** |
-| **数据更新时间** | **2027-01-01** |
-| **累积计入视频数量** | **1083** |
+| **数据更新时间** | **2027-01-02** |
+| **累积计入视频数量** | **1084** |
 | **最旧视频** | [【Mr.Quin】2022年8月17日《异度之刃3》弹幕录像](https://www.bilibili.com/video/av644671524/) |
-| **最新视频** | [【Mr.Quin】2026年12月31日《创史记：肠路漫漫跨年夜》+《求救航空》+《潜艇菜鸟团》+《Scam With Your Friends》弹幕录像](https://www.bilibili.com/video/av117883229176628/) |
+| **最新视频** | [【Mr.Quin】2027年1月1日《xQuinc创史记》+《Scam With Your Friends》弹幕录像](https://www.bilibili.com/video/av117889789067405/) |
 
 ---
+
+## xQuinc创史记
+
+| 游戏名称 | 直播日期 | 时长 | 集数   | 标题 | aid |
+| -------- | :------ | :---: | :---: | --- | :-: |
+| xQuinc创史记 | 2027-01-01 | 04:56:13 | Part 1 | [【Mr.Quin】2027年1月1日《xQuinc创史记》+《Scam With Your Friends》弹幕录像](https://www.bilibili.com/video/av117889789067405/) | 117889789067405 |
+
+## Scam With Your Friends
+
+| 游戏名称 | 直播日期 | 时长 | 集数   | 标题 | aid |
+| -------- | :------ | :---: | :---: | --- | :-: |
+| Scam With Your Friends | 2026-12-31 | 07:02:15 | Part 1 | [【Mr.Quin】2026年12月31日《创史记：肠路漫漫跨年夜》+《求救航空》+《潜艇菜鸟团》+《Scam With Your Friends》弹幕录像](https://www.bilibili.com/video/av117883229176628/) | 117883229176628 |
+| Scam With Your Friends | 2027-01-01 | 04:56:13 | Part 2 | [【Mr.Quin】2027年1月1日《xQuinc创史记》+《Scam With Your Friends》弹幕录像](https://www.bilibili.com/video/av117889789067405/) | 117889789067405 |
 
 ## 创史记：肠路漫漫跨年夜
 
@@ -27,12 +40,6 @@
 | 游戏名称 | 直播日期 | 时长 | 集数   | 标题 | aid |
 | -------- | :------ | :---: | :---: | --- | :-: |
 | 潜艇菜鸟团 | 2026-12-31 | 07:02:15 | Part 1 | [【Mr.Quin】2026年12月31日《创史记：肠路漫漫跨年夜》+《求救航空》+《潜艇菜鸟团》+《Scam With Your Friends》弹幕录像](https://www.bilibili.com/video/av117883229176628/) | 117883229176628 |
-
-## Scam With Your Friends
-
-| 游戏名称 | 直播日期 | 时长 | 集数   | 标题 | aid |
-| -------- | :------ | :---: | :---: | --- | :-: |
-| Scam With Your Friends | 2026-12-31 | 07:02:15 | Part 1 | [【Mr.Quin】2026年12月31日《创史记：肠路漫漫跨年夜》+《求救航空》+《潜艇菜鸟团》+《Scam With Your Friends》弹幕录像](https://www.bilibili.com/video/av117883229176628/) | 117883229176628 |
 
 ## 明日方舟：终末地
 
